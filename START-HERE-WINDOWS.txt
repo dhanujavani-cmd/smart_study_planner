@@ -1,0 +1,18 @@
+SMART STUDY PLANNER - WINDOWS QUICK START
+
+1) Extract the ZIP file.
+2) Open VS Code -> File -> Open Folder -> select smart-study-planner.
+3) Open Terminal 1:
+   cd server
+   npm install
+   Copy-Item .env.example .env
+   (Open server/.env and add your MongoDB Atlas URI and a private JWT_SECRET.)
+   npm run dev
+4) Open Terminal 2:
+   cd client
+   npm install
+   Copy-Item .env.example .env
+   npm run dev
+5) Open http://localhost:5173 and register a new account.
+
+Keep both terminals running. Do not share your .env files or upload them to GitHub.

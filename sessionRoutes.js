@@ -1,0 +1,11 @@
+const router=require('express').Router();
+const auth=require('../middleware/authMiddleware');
+const controller=require('../controllers/sessionController');
+router.use(auth);
+router.get('/today',controller.getTodaySessions);
+router.route('/').get(controller.getSessions).post(controller.createSession);
+router.get('/:id',controller.getSession);
+router.put('/:id',controller.updateSession);
+router.patch('/:id/status',controller.updateStatus);
+router.delete('/:id',controller.deleteSession);
+module.exports=router;
